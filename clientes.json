@@ -1,0 +1,19 @@
+[
+    {"id": 1,
+        "nome" : "Daniel Melo" ,
+        "empresa" : "Retifica pro" ,
+        "email" : "danielsmello@gmail.com" ,
+        "telefone" : "51987564327"},
+    {
+        "id": 2,
+        "nome" : "Paulo Guedes" ,
+        "empresa" : "mecanica paulão" ,
+        "email" : "pauloguedes@gmail.com" ,
+        "telefone" : "51987563468"},
+    {
+        "id" : 3,
+        "nome" : "Marcos Silva" ,
+        "empresa" : "Marção autocenter" ,
+        "email" : "marcossilva@gmail.com" ,
+        "telefone" : "51988345678"}
+]

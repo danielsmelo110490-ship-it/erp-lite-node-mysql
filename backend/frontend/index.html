@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>ERP Lite</title>
+</head>
+<body>
+
+  <h1>Clientes</h1>
+  <ul id="lista-clientes"></ul>
+
+  <script>
+    fetch("http://localhost:3000/clientes")
+      .then(res => res.json())
+      .then(clientes => {
+        const lista = document.getElementById("lista-clientes");
+
+        clientes.forEach(c => {
+          const li = document.createElement("li");
+          li.textContent = ${c.nome} - ${c.email};
+          lista.appendChild(li);
+        });
+      });
+  </script>
+
+</body>
+</html>
